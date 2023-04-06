@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Penguino</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="edit_personality">Personality</string>
+    <string name="edit_name">Name</string>
+    <string name="edit_age">Age</string>
+    <string name="button_register">Register</string>
+    <string name="title_activity_compose">Penguino</string>
+    <string name="title_activity_permission">PermissionActivity</string>
+</resources>
