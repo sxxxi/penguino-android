@@ -3,5 +3,5 @@ The controller for our hardware application utilizing Bluetooth Low Energy to en
 
 ## Demo
 <p align="center">
-  <img src="https://github.com/sxxxi/penguino-app/blob/main/repo/media/pengu.gif" width="250" />
+  <img src="https://github.com/sxxxi/penguino-android/blob/main/repo/media/pengu.gif" width="250" />
 </p>
